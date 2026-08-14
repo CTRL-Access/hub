@@ -1,0 +1,10 @@
+Use the claude_design MCP (https://api.anthropic.com/v1/design/mcp, auth via /design-login) to import this project:
+https://claude.ai/design/p/03e2ae9e-8d06-49b1-b450-2f082ee1208c?file=CTRL%2BAccess+Wireframes.dc.html
+
+Focus on these files (the whole project is readable):
+- `CTRL+Access Wireframes.dc.html`
+
+Also read these files the selection imports:
+- `support.js`
+
+Implement: `CTRL+Access Wireframes.dc.html`
